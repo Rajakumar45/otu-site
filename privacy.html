@@ -12,13 +12,14 @@ nav a{color:#A3264A;margin-right:16px;font-weight:600}
 </style></head><body><main>
 <a class="brand" href="index.html">OTU</a>
 <nav><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>
-<h1>Privacy policy</h1><p class="muted">Updated 8 December 2026</p><p>OTU (Our Tiny Universe) is a private app for two people in a relationship. It is built so that the people who run it cannot read what you share. This page explains exactly what we keep, why, and for how long.</p>
+<h1>Privacy policy</h1><p class="muted">Updated 9 December 2026</p><p>OTU (Our Tiny Universe) is a private app for two people in a relationship. It is built so that the people who run it cannot read what you share. This page explains exactly what we keep, why, and for how long.</p>
 <h2>What we keep on our server</h2>
-<p>Your email address, so we can send you a sign-in link. We never show it to other users, and we never use passwords.</p>
+<p>Your email address, so you can sign in (with an emailed sign-in link, or with Google if you choose). We never show it to other users. Normal accounts have no password.</p>
 <p>Your display name, your public encryption key, who you are paired with, and the day you got together, so your partner's phone can show them.</p>
 <p>When you were last online, so your partner can see it.</p>
 <p>A push notification token, so we can tell your phone that something new arrived. Notifications only say who it is from, never what it says.</p>
 <p>Your Together Pro status and any gift code you used, and short-lived counters of wrong pairing or gift codes (to stop guessing attacks).</p>
+<p>If you sign in with Google, Google tells us your email address and name; we do not get your Google password or contacts.</p>
 <h2>What we cannot read</h2>
 <p>Messages, photos, videos, voice notes, doodles, game moves, moods, Memory Vault items and meet-up plans are locked (end-to-end encrypted) on your phone before they leave it. Only your two phones hold the keys. We cannot open them, and neither can anyone who breaks into our server.</p>
 <p>If your partner's phone is offline, the locked copy waits on our server for at most 7 days and is deleted as soon as it is picked up.</p>
@@ -26,7 +27,12 @@ nav a{color:#A3264A;margin-right:16px;font-weight:600}
 <h2>What stays on your phone only</h2>
 <p>Chat history, kept for 7 days in an encrypted file. Birthdays, gift ideas, couple insights, sound and game settings. Photo filters run on your phone; your photos are not sent anywhere to be filtered.</p>
 <h2>Services we use</h2>
-<p>Supabase (database, sign-in, file storage and server functions), Expo and Google Firebase Cloud Messaging (push notifications), Gmail (sending sign-in emails), a free public exchange-rate service for gift prices (it receives no personal data), and Spotify: when a Spotify link is shared, each phone loads that song's public name and cover from Spotify, and Play opens the Spotify app. If you choose Connect Spotify, you sign in on Spotify's own page; the sign-in key stays on your phone and is only used to search songs and play them in your Spotify app. OTU never sees your Spotify password and never sends any of this to our server. We do not use ads, trackers, analytics SDKs or data brokers, and we never sell or share your data.</p>
+<p>Supabase (database, sign-in, file storage and server functions), Expo and Google Firebase Cloud Messaging (push notifications), Gmail (sending sign-in emails), Google Sign-In (only if you choose it), and a free public exchange-rate service for gift prices (it receives no personal data).</p>
+<p>Video calls go directly between your two phones and are encrypted end to end. To connect the call, the phones use Cloudflare and Google connection helpers (STUN/TURN), which see your network address but never the call's picture or sound.</p>
+<p>Photo filters use Google ML Kit on your phone (Android). Your photos never leave your phone, but ML Kit sends Google basic technical data (device model, OS version, app version, speed and error counts) for diagnostics.</p>
+<p>Spotify: when a Spotify link is shared, each phone loads that song's public name and cover from Spotify, and Play opens the Spotify app. If you choose Connect Spotify, you sign in on Spotify's own page; the sign-in key stays on your phone and is only used to search songs and play them in your Spotify app. OTU never sees your Spotify password and never sends any of this to our server.</p>
+<p>We do not use ads, trackers, analytics SDKs or data brokers, and we never sell or share your data. The app and our website use no cookies.</p>
+<p>We only send emails you need: sign-in links and replies to your requests. We do not send marketing emails or newsletters, so there is nothing to unsubscribe from.</p>
 <h2>Your choices</h2>
 <p>You can change your name and your together day in the Profile tab.</p>
 <p>You can delete your account at any time in Profile, Delete my account. This removes your login, your profile, your pairing, every locked file of your couple and everything waiting for you, straight away. It also clears the app's data from that phone. Your partner's phone keeps its own 7-day chat history until it expires.</p>
