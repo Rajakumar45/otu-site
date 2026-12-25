@@ -26,6 +26,33 @@ li{margin:6px 0}
 .feat b{display:block;color:#FBEFF2;font-size:15px;margin-bottom:2px}
 .note{color:#8E5D6E;font-size:13px}
 a{color:#FF8A6B}
+.steps{display:grid;gap:14px;margin-top:6px}
+.st{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:#1F0812;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:16px}
+.st h3{margin:0 0 4px;font-size:16px}.st p{margin:0;color:#C98FA2;font-size:14px}
+.num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#FF8A6B;color:#16050C;font-weight:800;font-size:13px;margin-right:8px}
+.ph{text-align:left;position:relative;width:150px;height:250px;border-radius:24px;background:#0E0307;padding:8px;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 14px 30px rgba(0,0,0,.4)}
+.sc{position:relative;height:100%;border-radius:17px;background:#F4F1F3;overflow:hidden;color:#222;font-size:9px;line-height:1.3}
+.sc.dk{background:#1A060E;color:#FBEFF2}
+.sb{height:14px;display:flex;justify-content:space-between;padding:3px 10px;font-size:7px;color:#666}
+.url{margin:4px 8px;height:16px;border-radius:8px;background:#E3DDE0;font-size:7px;color:#777;display:flex;align-items:center;padding:0 7px}
+.ln{height:6px;border-radius:3px;background:#DCD4D8;margin:6px 10px}.ln.s{width:55%}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:14px 14px 0 0;padding:10px;box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+.dlg{position:absolute;left:10px;right:10px;top:70px;background:#fff;border-radius:14px;padding:11px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.dim:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.dim .dlg,.dim .sheet{z-index:2}
+.t{font-weight:700;font-size:10px;margin-bottom:4px}
+.g{color:#777}
+.row{display:flex;justify-content:flex-end;gap:10px;margin-top:9px;font-weight:700;font-size:9px}
+.hl{color:#C2476B;position:relative}
+.hl:after{content:"";position:absolute;inset:-4px -6px;border:2px solid #FF8A6B;border-radius:8px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.08)}}
+.ic{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#FF8A6B;color:#fff;font-size:9px;vertical-align:middle;margin-right:5px}
+.tg{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:10px;padding:8px;margin:8px}
+.sw{width:24px;height:13px;border-radius:7px;background:#C2476B;position:relative}.sw:after{content:"";position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:#fff}
+.code{margin:10px auto;width:max-content;letter-spacing:3px;font:700 14px Georgia,serif;background:#2A0C18;border:1px dashed #FF8A6B;border-radius:10px;padding:6px 10px;color:#FF8A6B}
+.obtn{margin:6px 12px;border-radius:999px;background:#FF8A6B;color:#16050C;text-align:center;font-weight:700;padding:6px}
+@media (max-width:520px){.st{grid-template-columns:1fr;justify-items:center;text-align:center}}
+@media (prefers-reduced-motion:reduce){.hl:after{animation:none}}
 footer{margin-top:40px;text-align:center;color:#8E5D6E;font-size:13px}
 </style></head><body><main>
 <div class="top"><a class="brand" href="index.html">OTU</a>
@@ -48,14 +75,38 @@ footer{margin-top:40px;text-align:center;color:#8E5D6E;font-size:13px}
 <div><b>Plans &amp; surprises</b>Meet-up planner, birthday surprises and a PIN-locked memory vault.</div>
 </div>
 
-<div class="card">
+<div class="card" id="install">
 <h2>How to install</h2>
-<ol>
-<li>Tap <b>Download for Android</b> above and wait for the file to finish.</li>
-<li>Open the downloaded <b>OTU.apk</b> from your notifications or the Downloads folder.</li>
-<li>If Android asks, tap <b>Settings</b> and turn on <b>Allow from this source</b> for your browser, then go back.</li>
-<li>Tap <b>Install</b>, then <b>Open</b>. Sign in with Google or your email, and pair with your partner using your code.</li>
-</ol>
+<p class="note" style="margin:0 0 12px">Takes about a minute. Your phone may look a little different, but the steps are the same.</p>
+<div class="steps">
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc"><div class="sb"><span>9:41</span><span>▮▮ ●</span></div><div class="url">rajakumar45.github.io/otu-site</div><div class="ln"></div><div class="ln s"></div><div class="obtn" style="margin-top:14px">⬇ Download for Android</div><div class="ln"></div><div class="ln s"></div>
+<div class="sheet"><div class="t">Download file?</div><div class="g">OTU.apk · 200 MB</div><div class="row"><span class="g">Cancel</span><span class="hl">Download</span></div></div></div></div>
+<div><h3><span class="num">1</span>Download the file</h3><p>Tap <b>Download for Android</b> at the top of this page. If your browser asks, tap <b>Download</b>. Wi-Fi is best, as the file is about 200 MB.</p></div></div>
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc dim"><div class="sb"><span>9:41</span><span>▮▮ ●</span></div><div class="url">rajakumar45.github.io/otu-site</div><div class="ln"></div><div class="ln s"></div><div class="ln"></div>
+<div class="dlg"><div class="t">File might be harmful</div><div class="g">Apps from outside the Play Store can show this warning.</div><div class="row"><span class="g">Cancel</span><span class="hl">Download anyway</span></div></div></div></div>
+<div><h3><span class="num">2</span>Keep the file</h3><p>Your browser may warn you, because OTU isn't from the Play Store. That's normal. Tap <b>Download anyway</b> (or <b>OK</b>).</p></div></div>
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc"><div class="sb"><span>9:42</span><span>▮▮ ●</span></div>
+<div class="tg" style="display:block"><span class="ic">⬇</span><b>OTU.apk</b><div class="g" style="margin:3px 0 0 23px">Download complete · 200 MB</div><div class="row"><span class="hl">Open</span></div></div><div class="ln"></div><div class="ln s"></div><div class="ln"></div></div></div>
+<div><h3><span class="num">3</span>Open OTU.apk</h3><p>When it finishes, tap <b>Open</b>. Or find <b>OTU.apk</b> in your notifications or the <b>Downloads</b> folder.</p></div></div>
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc"><div class="sb"><span>9:42</span><span>▮▮ ●</span></div><div style="padding:6px 10px" class="t">← Install unknown apps</div>
+<div class="tg"><span><span class="ic">🌐</span>Your browser</span></div>
+<div class="tg"><span class="hl">Allow from this source</span><span class="sw"></span></div><div class="g" style="padding:0 10px;font-size:8px">Lets this browser install apps you download.</div></div></div>
+<div><h3><span class="num">4</span>Allow installs (first time only)</h3><p>If Android says installs are blocked, tap <b>Settings</b>, switch on <b>Allow from this source</b>, then tap back.</p></div></div>
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc dim"><div class="sb"><span>9:43</span><span>▮▮ ●</span></div><div class="ln"></div><div class="ln s"></div>
+<div class="dlg" style="text-align:center"><img src="icon.png" alt="" style="width:30px;height:30px;border-radius:8px"><div class="t" style="margin-top:4px">OTU</div><div class="g">Do you want to install this app?</div><div class="row" style="justify-content:center;gap:18px"><span class="g">Cancel</span><span class="hl">Install</span></div></div></div></div>
+<div><h3><span class="num">5</span>Tap Install</h3><p>Tap <b>Install</b>. If Google Play Protect asks, choose <b>Install anyway</b>. When it's done, tap <b>Open</b>.</p></div></div>
+
+<div class="st"><div class="ph" aria-hidden="true"><div class="sc dk"><div class="sb" style="color:#C98FA2"><span>9:44</span><span>▮▮ ●</span></div><div style="text-align:center;margin-top:16px"><img src="icon.png" alt="" style="width:34px;height:34px;border-radius:9px"><div class="t" style="margin-top:6px;font-size:11px">Pair with your person</div><div style="color:#C98FA2">Share your code</div></div><div class="code">OTU·4F7K</div><div class="obtn"><span class="hl" style="color:#16050C">Send code</span></div></div></div>
+<div><h3><span class="num">6</span>Sign in and pair</h3><p>Sign in with Google or your email, then send your pairing code to your partner. They need OTU on their phone too.</p></div></div>
+
+</div>
+<div style="text-align:center;margin-top:18px"><a class="btn" href="https://github.com/Rajakumar45/otu-site/releases/latest/download/OTU.apk">Download for Android</a></div>
+<p class="note" style="margin:14px 0 0"><b style="color:#F6C9D3">Samsung phone?</b> If the install is blocked, open Settings → Security and privacy → Auto Blocker, switch it off while you install, then switch it back on.</p>
 </div>
 
 <div class="card">
